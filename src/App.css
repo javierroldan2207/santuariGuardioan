@@ -1,0 +1,30 @@
+:root {
+  --primary-color: #359c6e;    /* Verde Bosque */
+  --secondary-color: #d8f3dc;  /* Verde Claro */
+  --accent-color: #ffd700;     /* Dorado Mágico */
+  --danger-color: #e63946;     /* Rojo Alerta */
+  --text-color: #1b4332;       /* Texto Oscuro */
+  --bg-color: #f4f9f4;         /* Fondo Pergamino suave */
+  --card-bg: #ffffff;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.sanctuary-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: var(--primary-color);
+  text-shadow: 2px 2px 0px rgba(0,0,0,0.1);
+}
